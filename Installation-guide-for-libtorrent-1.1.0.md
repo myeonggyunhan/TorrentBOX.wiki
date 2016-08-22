@@ -1,4 +1,3 @@
-# Installation guide for libtorrent 1.1.0 
 This is guide for install libtorrent 1.1.0 (python3 binding)  
 First, download libtorrent 1.1.0 from https://github.com/arvidn/libtorrent/releases
 ```bash
