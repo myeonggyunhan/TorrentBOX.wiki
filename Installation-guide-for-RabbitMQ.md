@@ -1,5 +1,3 @@
-# Installation guide for RabbitMQ
-
 ## Ubuntu
 ```bash
 $ sudo apt-get update
