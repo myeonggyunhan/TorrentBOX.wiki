@@ -1,5 +1,6 @@
-# Installation guide for libtorrent 1.1.0 (python3 binding)
-Download libtorrent 1.1.0 from https://github.com/arvidn/libtorrent/releases
+# Installation guide for libtorrent 1.1.0 
+This is guide for install libtorrent 1.1.0 (python3 binding)  
+First, download libtorrent 1.1.0 from https://github.com/arvidn/libtorrent/releases
 ```bash
 $ wget https://github.com/arvidn/libtorrent/releases/download/libtorrent-1_1/libtorrent-rasterbar-1.1.0.tar.gz
 $ tar xvf libtorrent-rasterbar-1.1.0.tar.gz
